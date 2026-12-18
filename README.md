@@ -5,7 +5,7 @@ The [Basekick](https://basekick.ai) skill for coding agents: the safety rules yo
 ## Install
 
 ```sh
-npx skills@1.11.0 add https://github.com/basekick-labs/basekick-ai-skills --skill basekick -g -y
+npx skills@1.11.0 add https://github.com/basekick-labs/basekick-ai-skills --skill basekick -g -y -a claude-code -a codex -a opencode
 ```
 
 Run it from your home directory. It installs `skills/basekick` into your own skills folder, `~/.agents/skills/basekick`, which the installer uses for Codex, Cursor and other agents, and links it into `~/.claude/skills/basekick` for Claude Code. It needs Node.js 22.20 or later, and `git`. The `skills` installer reports installs to skills.sh unless `DISABLE_TELEMETRY=1` is set. Read [`skills/basekick/SKILL.md`](skills/basekick/SKILL.md) before you install it: your agent follows it.
